@@ -1,4 +1,4 @@
-# Hi there 👋, I'm [Your Name]
+# Hi there 👋, I'm Akshat Bansal
 
 🌟 **Data Analyst | Aspiring Data Scientist | ML Enthusiast**  
 
@@ -8,7 +8,7 @@ Currently exploring advanced analytics, visualization tools, and real-world ML a
 ---
 
 ## 🔹 About Me  
-- 🎓 Background: [Your degree/field]  
+- 🎓 Background: BTECH CSE  
 - 📊 Skilled in: **Python, SQL, Excel, Power BI, Pandas, Scikit-Learn**  
 - 📈 Interested in: **Data Analysis, Machine Learning, AI, Business Intelligence**  
 - 💡 Currently learning: **Deep Learning & MLOps**  
@@ -44,8 +44,8 @@ Currently exploring advanced analytics, visualization tools, and real-world ML a
 ---
 
 ## 🔹 Let’s Connect  
-- 🌐 Portfolio: [your-portfolio-link]  
-- 💼 LinkedIn: [your-linkedin-link]  
-- 📧 Email: [your-email]  
+- 💼 LinkedIn: www.linkedin.com/in/akshatbansal9369  
+- 📧 Email: bansalakshat9369@gmail.com
+
 
 💡 *I’m open to internships, collaborations, and exciting data projects!*  
